@@ -3,13 +3,50 @@
 main{max-width:760px;margin:0 auto;padding:32px 16px 64px}h1{font-size:30px;line-height:1.2;margin:8px 0 4px}h2{font-size:21px;margin:28px 0 6px}
 a{color:var(--accent)}code{background:#ebe1cf;padding:1px 5px;border-radius:4px;font-size:.9em;word-break:break-all}
 nav{display:flex;gap:14px;align-items:center;margin-bottom:12px}nav img{width:44px;height:44px;border-radius:10px}nav a{font-weight:600;text-decoration:none}
-.lang{margin-left:auto;font-size:15px}hr{border:0;border-top:1px solid #dccfb8;margin:40px 0}footer{color:var(--muted);font-size:14px;margin-top:40px}</style></head><body><main>
+.lang{margin-left:auto;font-size:15px}hr{border:0;border-top:1px solid #dccfb8;margin:40px 0}footer{color:var(--muted);font-size:14px;margin-top:40px}
+.tester{background:#fbf7ef;border:1px solid #dccfb8;border-radius:12px;padding:16px;margin:8px 0 4px;max-width:460px}
+.tester>label{display:block;font-weight:600;font-size:15px;margin-bottom:2px}.tester small{display:block;color:var(--muted);font-size:14px;margin-bottom:6px}
+.tester input[type=email]{width:100%;font:inherit;padding:10px 12px;border:1px solid #cdbfa6;border-radius:8px;background:#fff;color:var(--ink)}
+.tester input[type=email]:focus{outline:2px solid var(--accent);outline-offset:1px}
+.tester fieldset{border:0;padding:0;margin:12px 0}.tester fieldset label{display:inline-flex;gap:6px;align-items:center;margin-right:18px}
+.tester button{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:10px 22px;cursor:pointer}
+.tester button:disabled{opacity:.6;cursor:default}.tester .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.tester .done{margin:0;font-weight:600}.tester .note{color:var(--muted);font-size:14px;margin:10px 0 0}</style></head><body><main>
 <nav><a href=""><img src="icon.png" alt="Psyooth"></a><a href="">Psyooth</a><span class="lang"><a href="#en">English</a> · <a href="#tr">Türkçe</a></span></nav>
 <section id="en"><h1>Psyooth</h1><p>A survivor-style action game about abandoned pets and the rescued animals who help them. Clear the Scars from their memories in short arena runs, read every animal's story, and give it a name.</p>
 <p><strong>When the game officially launches, we will donate 20% of our net revenue every month to animal protection associations in Turkey.</strong></p>
 <p>Coming soon to Google Play and the App Store.</p>
+<h2 id="become-a-tester">Become a tester</h2><p>Psyooth is in early access. Leave your email to be one of the first to play, and we will send you an invite.</p>
+<form class="tester" data-done="Thanks! Your invite will come by email." data-fail="It didn't go through. Please try again." action="https://docs.google.com/forms/d/e/1FAIpQLSd5ST3VtrTCIxxTUNrSfeKvYWyzS3IKVwtiBqklr3xn-lNovA/formResponse" method="post">
+<label for="email-en">Email</label><small>The one you use on Google Play or the App Store</small><input id="email-en" type="email" name="emailAddress" required autocomplete="email">
+<fieldset><label><input type="radio" name="entry.1160299277" value="Android" required> Android</label><label><input type="radio" name="entry.1160299277" value="iPhone"> iPhone</label></fieldset>
+<div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+<button type="submit">Send</button><p class="note">Used only for the test invite. <a href="privacy/">Privacy Policy</a></p></form>
 <p><a href="privacy/">Privacy Policy</a> · <a href="mailto:dystokles@gmail.com">Contact</a> · <a href="https://x.com/psyooth">X</a> · <a href="https://www.instagram.com/psyooth">Instagram</a> · <a href="https://www.tiktok.com/@psyoothgame">TikTok</a> · <a href="https://www.youtube.com/@psyooth">YouTube</a></p></section><hr><section id="tr" lang="tr"><h1>Psyooth</h1><p>Terk edilmiş evcil hayvanları ve onlara yardım eden kurtarılmış hayvanları anlatan, survivor tarzı bir aksiyon oyunu. Kısa oyunlarda anılarındaki travmaları temizle, her hayvanın hikâyesini oku ve ona bir ad ver.</p>
 <p><strong>Oyun resmî olarak çıktığında her ay net gelirimizin %20'si Türkiye'deki hayvan koruma derneklerine bağışlanacaktır.</strong></p>
 <p>Yakında Google Play ve App Store'da.</p>
+<h2 id="tester">Tester ol</h2><p>Psyooth erken erişimde. İlk oynayanlardan biri olmak için e-postanı yaz, davetini gönderelim.</p>
+<form class="tester" data-done="Teşekkürler! Davetin e-postana gelecek." data-fail="Gönderilemedi, bir daha dener misin?" action="https://docs.google.com/forms/d/e/1FAIpQLSd5ST3VtrTCIxxTUNrSfeKvYWyzS3IKVwtiBqklr3xn-lNovA/formResponse" method="post">
+<label for="email-tr">E-posta</label><small>Google Play ya da App Store'da kullandığın adres</small><input id="email-tr" type="email" name="emailAddress" required autocomplete="email">
+<fieldset><label><input type="radio" name="entry.1160299277" value="Android" required> Android</label><label><input type="radio" name="entry.1160299277" value="iPhone"> iPhone</label></fieldset>
+<div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+<button type="submit">Gönder</button><p class="note">Sadece test daveti için kullanılır. <a href="privacy/#tr">Gizlilik Politikası</a></p></form>
 <p><a href="privacy/#tr">Gizlilik Politikası</a> · <a href="mailto:dystokles@gmail.com">İletişim</a></p></section>
-<footer>© 2026 Dystokles · <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a></footer></main></body></html>
+<footer>© 2026 Dystokles · <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a></footer></main>
+<script>
+document.querySelectorAll('form.tester').forEach(function (f) {
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var b = f.querySelector('button'), hp = f.querySelector('[name=website]');
+    var done = function (text) { var p = document.createElement('p'); p.className = 'done'; p.textContent = text; f.replaceChildren(p); };
+    if (hp.value) { done(f.dataset.done); return; }
+    var data = new URLSearchParams();
+    data.append('emailAddress', f.querySelector('[name=emailAddress]').value.trim());
+    data.append('entry.1160299277', f.querySelector('[name="entry.1160299277"]:checked').value);
+    b.disabled = true;
+    fetch(f.action, { method: 'POST', mode: 'no-cors', body: data })
+      .then(function () { done(f.dataset.done); })
+      .catch(function () { b.disabled = false; alert(f.dataset.fail); });
+  });
+});
+</script></body></html>
