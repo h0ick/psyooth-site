@@ -3,7 +3,7 @@
 main{max-width:760px;margin:0 auto;padding:32px 16px 64px}h1{font-size:30px;line-height:1.2;margin:8px 0 4px}h2{font-size:21px;margin:28px 0 6px}
 a{color:var(--accent)}code{background:#ebe1cf;padding:1px 5px;border-radius:4px;font-size:.9em;word-break:break-all}
 nav{display:flex;gap:14px;align-items:center;margin-bottom:12px}nav img{width:44px;height:44px;border-radius:10px}nav a{font-weight:600;text-decoration:none}
-.lang{margin-left:auto;font-size:15px}hr{border:0;border-top:1px solid #dccfb8;margin:40px 0}footer{color:var(--muted);font-size:14px;margin-top:40px}</style></head><body><main>
+.lang{margin-left:auto;font-size:15px}hr{border:0;border-top:1px solid #dccfb8;margin:40px 0}footer{color:var(--muted);font-size:14px;margin-top:40px}</style><style>.l-en #tr,.l-tr #en,.l-en main>hr,.l-tr main>hr{display:none}.lang [aria-current]{color:var(--ink);text-decoration:none;font-weight:700}</style><script>!function(){var d=document.documentElement,l=location.hash.slice(1);if(l!=='en'&&l!=='tr'){try{l=localStorage.getItem('psyooth-lang')}catch(e){l=null}}if(l!=='en'&&l!=='tr'){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';l=/^tr/i.test(n)?'tr':'en'}d.className='l-'+l;d.lang=l}()</script></head><body><main>
 <nav><a href="../"><img src="../icon.png" alt="Psyooth"></a><a href="../">Psyooth</a><span class="lang"><a href="#en">English</a> · <a href="#tr">Türkçe</a></span></nav>
 <section id="en"><h1>Psyooth Privacy Policy</h1>
 <p><strong>Developer:</strong> Dystokles · <strong>Contact:</strong> dystokles@gmail.com · <strong>Last updated:</strong> 4 December 2026</p>
@@ -92,4 +92,34 @@ nav{display:flex;gap:14px;align-items:center;margin-bottom:12px}nav img{width:44
 <p>Yaşadığınız yere göre (örneğin Türkiye'de KVKK, AB'de GDPR kapsamında) hakkınızda hangi verileri tuttuğumuzu öğrenme, bunların düzeltilmesini ya da silinmesini isteme ve kullanılmasına itiraz etme hakkınız vardır. Uygulamada elimizde olabilecek tek veri, bize gönderdiğiniz e-posta ile rastgele kimliğinizin altındaki hediye kaydıdır. dystokles@gmail.com adresine yazın; 30 gün içinde yanıt veririz.</p>
 <h2>Değişiklikler</h2>
 <p>Bu politikada yapacağımız her değişikliği bu sayfada yayımlar, üstteki tarihi güncelleriz.</p></section>
-<footer>© 2026 Dystokles · <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a></footer></main></body></html>
+<footer>© 2026 Dystokles · <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a></footer></main><script>
+(function () {
+  var d = document.documentElement, secs = { en: document.getElementById('en'), tr: document.getElementById('tr') };
+  var links = document.querySelectorAll('.lang a');
+  function show(l) {
+    d.className = 'l-' + l; d.lang = l;
+    links.forEach(function (a) {
+      if (a.getAttribute('href') === '#' + l) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+  }
+  function sync() {
+    var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
+    if (!el) return;
+    show(secs.tr.contains(el) ? 'tr' : 'en');
+    if (el === secs.en || el === secs.tr) window.scrollTo(0, 0); else el.scrollIntoView();
+  }
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var l = a.getAttribute('href').slice(1);
+      try { localStorage.setItem('psyooth-lang', l); } catch (err) {}
+      show(l);
+      history.replaceState(null, '', '#' + l);
+      window.scrollTo(0, 0);
+    });
+  });
+  window.addEventListener('hashchange', sync);
+  show(d.className === 'l-tr' ? 'tr' : 'en');
+  sync();
+})();
+</script></body></html>

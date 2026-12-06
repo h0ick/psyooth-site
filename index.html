@@ -11,7 +11,7 @@ nav{display:flex;gap:14px;align-items:center;margin-bottom:12px}nav img{width:44
 .tester fieldset{border:0;padding:0;margin:12px 0}.tester fieldset label{display:inline-flex;gap:6px;align-items:center;margin-right:18px}
 .tester button{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:10px 22px;cursor:pointer}
 .tester button:disabled{opacity:.6;cursor:default}.tester .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.tester .done{margin:0;font-weight:600}.tester .note{color:var(--muted);font-size:14px;margin:10px 0 0}</style></head><body><main>
+.tester .done{margin:0;font-weight:600}.tester .note{color:var(--muted);font-size:14px;margin:10px 0 0}</style><style>.l-en #tr,.l-tr #en,.l-en main>hr,.l-tr main>hr{display:none}.lang [aria-current]{color:var(--ink);text-decoration:none;font-weight:700}</style><script>!function(){var d=document.documentElement,l=location.hash.slice(1);if(l!=='en'&&l!=='tr'){try{l=localStorage.getItem('psyooth-lang')}catch(e){l=null}}if(l!=='en'&&l!=='tr'){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';l=/^tr/i.test(n)?'tr':'en'}d.className='l-'+l;d.lang=l}()</script></head><body><main>
 <nav><a href=""><img src="icon.png" alt="Psyooth"></a><a href="">Psyooth</a><span class="lang"><a href="#en">English</a> · <a href="#tr">Türkçe</a></span></nav>
 <section id="en"><h1>Psyooth</h1><p>A survivor-style action game about abandoned pets and the rescued animals who help them. Clear the Scars from their memories in short arena runs, and read every animal's story.</p>
 <p><strong>When the game officially launches, we will donate 20% of our net revenue every month to animal protection associations in Turkey.</strong></p>
@@ -49,4 +49,34 @@ document.querySelectorAll('form.tester').forEach(function (f) {
       .catch(function () { b.disabled = false; alert(f.dataset.fail); });
   });
 });
+</script><script>
+(function () {
+  var d = document.documentElement, secs = { en: document.getElementById('en'), tr: document.getElementById('tr') };
+  var links = document.querySelectorAll('.lang a');
+  function show(l) {
+    d.className = 'l-' + l; d.lang = l;
+    links.forEach(function (a) {
+      if (a.getAttribute('href') === '#' + l) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+  }
+  function sync() {
+    var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
+    if (!el) return;
+    show(secs.tr.contains(el) ? 'tr' : 'en');
+    if (el === secs.en || el === secs.tr) window.scrollTo(0, 0); else el.scrollIntoView();
+  }
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var l = a.getAttribute('href').slice(1);
+      try { localStorage.setItem('psyooth-lang', l); } catch (err) {}
+      show(l);
+      history.replaceState(null, '', '#' + l);
+      window.scrollTo(0, 0);
+    });
+  });
+  window.addEventListener('hashchange', sync);
+  show(d.className === 'l-tr' ? 'tr' : 'en');
+  sync();
+})();
 </script></body></html>
