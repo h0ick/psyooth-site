@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>Psyooth</title><link rel="icon" href="../icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6efe2;color:#2a2230;font:17px/1.55 system-ui,sans-serif}
+main{width:min(30rem,calc(100% - 2rem));margin:12vh auto;padding:1.5rem;border:1px solid #dccfb8;border-radius:12px;background:#fbf7ef}
+header{display:flex;align-items:center;gap:.65rem;font-weight:bold}img{border-radius:8px}
+h1{font-size:1.5rem}button{font:inherit;font-weight:600;color:white;background:#75452f;border:0;border-radius:8px;padding:.65rem 1rem;cursor:pointer}
+button:disabled{opacity:.65}
+</style></head><body><main>
+<header><img src="../icon.png" width="40" height="40" alt=""> Psyooth</header>
+<h1></h1><p role="status"></p><button type="button" hidden></button>
+<noscript>Please enable JavaScript to manage your subscription. / Aboneliğini yönetmek için JavaScript’i aç.</noscript>
+</main><script>
+const tr = new URLSearchParams(location.search).get('lang') === 'tr';
+const strings = tr ? {
+  title:'Oyun haberleri', intro:'Psyooth güncellemeleri için e-posta almayı buradan durdurabilirsin. Test davetin geçerliliğini korur.',
+  action:'Abonelikten çık', done:'Abonelikten çıktın. Artık oyun haberleri için sana e-posta göndermeyeceğiz.',
+  missing:'Lütfen güncelleme e-postandaki abonelikten çıkma bağlantısını aç.',
+  error:'İşlem tamamlanamadı. E-postandaki bağlantıyı kontrol edip tekrar dener misin?'
+} : {
+  title:'Game updates', intro:'You can stop receiving Psyooth update emails here. Your test invite will stay active.',
+  action:'Unsubscribe', done:'You’re unsubscribed. You won’t receive any more game update emails.',
+  missing:'Please open the unsubscribe link in your update email.',
+  error:'We couldn’t complete your request. Check the link in your update email and try again.'
+};
+const token = location.hash.slice(1);
+document.documentElement.lang = tr ? 'tr' : 'en';
+document.title = strings.title + ' · Psyooth';
+document.querySelector('h1').textContent = strings.title;
+const status = document.querySelector('[role=status]');
+const button = document.querySelector('button');
+status.textContent = token ? strings.intro : strings.missing;
+button.textContent = strings.action;
+button.hidden = !token;
+button.addEventListener('click', async function () {
+  button.disabled = true;
+  try {
+    const result = await fetch('https://script.google.com/macros/s/AKfycbwCQuKZ57hZmE5AQl2UYpm2OHYC22nAMKPJGEAZMTwPBv7E8BKTG2SLCz9yYkj4ER0/exec', {method:'POST', credentials:'omit', body:new URLSearchParams({action:'unsubscribe', token})});
+    if (!result.ok || (await result.json()).ok !== true) throw new Error();
+    status.textContent = strings.done;
+    button.hidden = true;
+    history.replaceState(null, '', location.pathname + location.search);
+  } catch {
+    status.textContent = strings.error;
+    button.disabled = false;
+  }
+});
+</script></body></html>

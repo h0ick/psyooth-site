@@ -11,6 +11,13 @@ nav{display:flex;gap:14px;align-items:center;margin-bottom:12px}nav img{width:44
 .tester fieldset{border:0;padding:0;margin:12px 0}.tester fieldset label{display:inline-flex;gap:6px;align-items:center;margin-right:18px}
 .tester button{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:10px 22px;cursor:pointer}
 .tester button:disabled{opacity:.6;cursor:default}.tester .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.tester .updates{display:flex;align-items:baseline;gap:.5em;margin:12px 0 16px;cursor:pointer}
+.updates input{accent-color:#864529}
+.tester dialog{width:min(26rem,calc(100% - 2rem));padding:1.4rem;border:1px solid #cdbfa6;border-radius:12px;background:#fbf7ef;color:var(--ink)}
+.tester dialog::backdrop{background:#2a223078}
+.tester dialog h2{margin:0}.tester dialog p{margin:.65rem 0 1rem}
+.choices{display:flex;flex-wrap:wrap;gap:.5rem}.choices button{flex:1 1 auto}
+.tester .choices button{background:#75452f;padding:.55rem .8rem}
 .tester .done{margin:0;font-weight:600}.tester .note{color:var(--muted);font-size:14px;margin:10px 0 0}</style><style>.l-en #tr,.l-tr #en,.l-en main>hr,.l-tr main>hr{display:none}.lang [aria-current]{color:var(--ink);text-decoration:none;font-weight:700}</style><script>!function(){var d=document.documentElement,l=location.hash.slice(1);if(l!=='en'&&l!=='tr'){try{l=localStorage.getItem('psyooth-lang')}catch(e){l=null}}if(l!=='en'&&l!=='tr'){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';l=/^tr/i.test(n)?'tr':'en'}d.className='l-'+l;d.lang=l}()</script></head><body><main>
 <nav><a href=""><img src="icon.png" alt="Psyooth"></a><a href="">Psyooth</a><span class="lang"><a href="#en">English</a> · <a href="#tr">Türkçe</a></span></nav>
 <section id="en"><h1>Psyooth</h1><p>A survivor-style action game about abandoned pets and the rescued animals who help them. Clear the Scars from their memories in short arena runs, and read every animal's story.</p>
@@ -20,8 +27,13 @@ nav{display:flex;gap:14px;align-items:center;margin-bottom:12px}nav img{width:44
 <form class="tester" data-done="Thanks! Your invite will come by email." data-fail="It didn't go through. Please try again." action="https://docs.google.com/forms/d/e/1FAIpQLSd5ST3VtrTCIxxTUNrSfeKvYWyzS3IKVwtiBqklr3xn-lNovA/formResponse" method="post">
 <label for="email-en">Email</label><small>The one you use on Google Play or the App Store</small><input id="email-en" type="email" name="emailAddress" required autocomplete="email">
 <fieldset><label><input type="radio" name="entry.1160299277" value="Android" required> Android</label><label><input type="radio" name="entry.1160299277" value="iPhone"> iOS</label></fieldset>
+<label class="updates"><input type="checkbox" name="entry.317189968" value="EN"> Email me when Psyooth gets an update</label>
+<dialog id="updates-en" aria-labelledby="updates-title-en">
+<h2 id="updates-title-en">Turn off game news?</h2><p>We won’t email you when a new update arrives :( You’ll still get your test invite.</p>
+<div class="choices"><button type="button" data-choice="off" autofocus>Turn off updates</button><button type="button" data-choice="on">Keep updates</button></div>
+</dialog>
 <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
-<button type="submit">Send</button><p class="note">Used only for the test invite. <a href="privacy/">Privacy Policy</a></p></form>
+<button type="submit">Send</button><p class="note">We’ll email your test invite and any updates you opt into. <a href="privacy/">Privacy Policy</a></p></form>
 <p><a href="privacy/">Privacy Policy</a> · <a href="mailto:dystokles@gmail.com">Contact</a> · <a href="https://x.com/psyooth">X</a> · <a href="https://www.instagram.com/psyooth">Instagram</a> · <a href="https://www.tiktok.com/@psyoothgame">TikTok</a> · <a href="https://www.youtube.com/@psyooth">YouTube</a></p></section><hr><section id="tr" lang="tr"><h1>Psyooth</h1><p>Terk edilmiş evcil hayvanları ve onlara yardım eden kurtarılmış hayvanları anlatan, survivor tarzı bir aksiyon oyunu. Kısa oyunlarda anılarındaki travmaları temizle ve her hayvanın hikâyesini oku.</p>
 <p><strong>Oyun resmî olarak çıktığında her ay net gelirimizin %20'si Türkiye'deki hayvan koruma derneklerine bağışlanacaktır.</strong></p>
 <p>Yakında Google Play ve App Store'da.</p>
@@ -29,20 +41,37 @@ nav{display:flex;gap:14px;align-items:center;margin-bottom:12px}nav img{width:44
 <form class="tester" data-done="Teşekkürler! Davetin e-postana gelecek." data-fail="Gönderilemedi, bir daha dener misin?" action="https://docs.google.com/forms/d/e/1FAIpQLSd5ST3VtrTCIxxTUNrSfeKvYWyzS3IKVwtiBqklr3xn-lNovA/formResponse" method="post">
 <label for="email-tr">E-posta</label><small>Google Play ya da App Store'da kullandığın adres</small><input id="email-tr" type="email" name="emailAddress" required autocomplete="email">
 <fieldset><label><input type="radio" name="entry.1160299277" value="Android" required> Android</label><label><input type="radio" name="entry.1160299277" value="iPhone"> iOS</label></fieldset>
+<label class="updates"><input type="checkbox" name="entry.317189968" value="TR"> Psyooth’a gelen yenilikleri bana e-postayla bildir</label>
+<dialog id="updates-tr" aria-labelledby="updates-title-tr">
+<h2 id="updates-title-tr">Oyun haberlerini kapatalım mı?</h2><p>Yeni bir güncelleme geldiğinde sana e-posta göndermeyeceğiz :( Test davetin yine gelecek.</p>
+<div class="choices"><button type="button" data-choice="off" autofocus>Haberleri kapat</button><button type="button" data-choice="on">Haberleri almaya devam et</button></div>
+</dialog>
 <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
-<button type="submit">Gönder</button><p class="note">Sadece test daveti için kullanılır. <a href="privacy/#tr">Gizlilik Politikası</a></p></form>
+<button type="submit">Gönder</button><p class="note">E-postana test davetini ve seçersen oyun haberlerini göndereceğiz. <a href="privacy/#tr">Gizlilik Politikası</a></p></form>
 <p><a href="privacy/#tr">Gizlilik Politikası</a> · <a href="mailto:dystokles@gmail.com">İletişim</a></p></section>
 <footer>© 2026 Dystokles · <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a></footer></main>
 <script>
 document.querySelectorAll('form.tester').forEach(function (f) {
+  var updates = f.querySelector('.updates input');
+  var dialog = f.querySelector('dialog');
+  updates.addEventListener('change', function () {
+    if (!updates.checked) dialog.showModal();
+  });
+  dialog.querySelectorAll('[data-choice]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      updates.checked = button.dataset.choice === 'on';
+      dialog.close();
+    });
+  });
   f.addEventListener('submit', function (e) {
     e.preventDefault();
-    var b = f.querySelector('button'), hp = f.querySelector('[name=website]');
+    var b = f.querySelector('button[type=submit]'), hp = f.querySelector('[name=website]');
     var done = function (text) { var p = document.createElement('p'); p.className = 'done'; p.textContent = text; f.replaceChildren(p); };
     if (hp.value) { done(f.dataset.done); return; }
     var data = new URLSearchParams();
     data.append('emailAddress', f.querySelector('[name=emailAddress]').value.trim());
     data.append('entry.1160299277', f.querySelector('[name="entry.1160299277"]:checked').value);
+    if (updates.checked) data.append(updates.name, updates.value);
     b.disabled = true;
     fetch(f.action, { method: 'POST', mode: 'no-cors', body: data })
       .then(function () { done(f.dataset.done); })
