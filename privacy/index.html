@@ -3,93 +3,217 @@
 main{max-width:760px;margin:0 auto;padding:32px 16px 64px}h1{font-size:30px;line-height:1.2;margin:8px 0 4px}h2{font-size:21px;margin:28px 0 6px}
 a{color:var(--accent)}code{background:#ebe1cf;padding:1px 5px;border-radius:4px;font-size:.9em;word-break:break-all}
 nav{display:flex;gap:14px;align-items:center;margin-bottom:12px}nav img{width:44px;height:44px;border-radius:10px}nav a{font-weight:600;text-decoration:none}
-.lang{margin-left:auto;font-size:15px}hr{border:0;border-top:1px solid #dccfb8;margin:40px 0}footer{color:var(--muted);font-size:14px;margin-top:40px}</style><style>.l-en #tr,.l-tr #en,.l-en main>hr,.l-tr main>hr{display:none}.lang [aria-current]{color:var(--ink);text-decoration:none;font-weight:700}</style><script>!function(){var d=document.documentElement,l=location.hash.slice(1);if(l!=='en'&&l!=='tr'){try{l=localStorage.getItem('psyooth-lang')}catch(e){l=null}}if(l!=='en'&&l!=='tr'){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';l=/^tr/i.test(n)?'tr':'en'}d.className='l-'+l;d.lang=l}()</script></head><body><main>
+.lang{margin-left:auto;font-size:15px}hr{border:0;border-top:1px solid #dccfb8;margin:40px 0}footer{color:var(--muted);font-size:14px;margin-top:40px}</style><style>.l-en #tr,.l-tr #en,.l-en main>hr,.l-tr main>hr{display:none}.lang [aria-current]{color:var(--ink);text-decoration:none;font-weight:700}</style><script>!function(){var d=document.documentElement,h=location.hash.slice(1),l=h==='delete'?'en':h==='sil'?'tr':h;if(l!=='en'&&l!=='tr'){try{l=localStorage.getItem('psyooth-lang')}catch(e){l=null}}if(l!=='en'&&l!=='tr'){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';l=/^tr/i.test(n)?'tr':'en'}d.className='l-'+l;d.lang=l}()</script></head><body><main>
 <nav><a href="../"><img src="../icon.png" alt="Psyooth"></a><a href="../">Psyooth</a><span class="lang"><a href="#en">English</a> · <a href="#tr">Türkçe</a></span></nav>
 <section id="en"><h1>Psyooth Privacy Policy</h1>
-<p><strong>Developer:</strong> Dystokles · <strong>Contact:</strong> dystokles@gmail.com · <strong>Last updated:</strong> 7 December 2026</p>
-<p>This policy covers the mobile game Psyooth on Android and iOS (package and bundle ID <code>com.psyooth</code>). It describes the game as it is today. If the game changes in a way that affects your data, we will update this page first.</p>
+<p><strong>Developer:</strong> Dystokles · <strong>Contact:</strong> <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a> · <strong>Last updated:</strong> 22 December 2026</p>
+<p>This policy covers the mobile game Psyooth on Android and iOS (package and bundle ID <code>com.psyooth</code>). Rankings, purchases and ads open with the first public release; test versions before it may not have all of them. If the game changes in a way that affects your data, we will update this page first.</p>
 <h2>The short version</h2>
 <ul>
-<li>You play without an account. We do not ask for your name, email, phone number, location, contacts or photos.</li>
-<li>Your progress is saved on your device.</li>
-<li>The game has no ads, no purchases and no analytics or tracking tools in it today.</li>
-<li>The only thing the game sends over the internet is a request to read gift codes and gifts, using a random ID that the game makes up for your save. The game engine (Unity) may also send anonymous technical details about your device (see below).</li>
+<li>You can play without an account. We do not ask for your name, phone number, location, contacts or photos.</li>
+<li>Signing in with Google Play Games (Android) or Game Center (iOS) is optional. It backs up your save to your own Google or iCloud account.</li>
+<li>Signed-in players can pick a nickname and appear in the Stay Up rankings. The nickname and score are visible to other players.</li>
+<li>The game sells optional in-app purchases. Google Play or the App Store takes the payment; we never see your card details.</li>
+<li>The game has video ads that play only when you tap for a reward. They come from Unity, which receives device data such as the advertising ID on Android. In the EEA, the UK, Switzerland and Türkiye the game starts the ad software only if you allow it; elsewhere you can turn off personal ads in Settings. If you buy No Ads, the game does not start the ad software at all.</li>
+<li>We do not sell personal data for money.</li>
 </ul>
 <h2>What is stored on your device</h2>
-<p>Your save (progress, settings, coins, what you have unlocked, which gift codes you have used) is kept in the app's own storage on your device. It is not uploaded to us. If you clear the app's data or uninstall the game, the save is deleted and we cannot bring it back.</p>
+<p>Your save (progress, settings, gold and Paws, what you have unlocked, which gift codes you have used, a record of your purchases, your nickname) is kept in the app's own storage on your device.</p>
 <p>When the game first starts it creates a random ID for your save (it looks like <code>b6f0c3d2-7a1e-4c57-9d0e-2f4a8c1e9b77</code>). It is not built from your device, your Google or Apple account or anything else about you. You can see it at the bottom of Settings.</p>
-<h2>What the game sends over the internet</h2>
-<p>Gift codes and personal gifts are kept in a Google Firebase Firestore database that we run. The game only reads from it; it never writes to it. All requests use HTTPS.</p>
+<h2>Signing in and cloud saves (optional)</h2>
+<p><strong>Android: Google Play Games.</strong> If you sign in, your save is copied to Saved Games in your own Google account, so you can get it back on another Android device. Google stores it under its own terms (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). We cannot read the saves in your Google account. The game learns your Play Games player ID and keeps only a scrambled form (a hash) of it on your device, to notice when the account changes.</p>
+<p><strong>iOS: Game Center.</strong> If you are signed in to Game Center, your save is copied to your own iCloud through Game Center saved games. Apple stores it under its own terms (<a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>). We cannot read it. The game keeps only a scrambled form of your Game Center player ID on your device, for the same reason.</p>
+<p>A save made on Android is not carried to iOS or the other way round: each store's account keeps its own.</p>
+<p>If you do not sign in, the save stays only on your device. If you then clear the app's data or uninstall the game, the save is gone and we cannot bring it back.</p>
+<h2>Rankings and nicknames</h2>
+<p>The Stay Up rankings run on Unity Gaming Services (Unity Technologies), which processes the data for us (<a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a>). They open on launch day.</p>
+<ul>
+<li><strong>Looking at a board without signing in.</strong> The game opens an anonymous session with Unity. Unity gives it a random player ID, and a session token is kept on your device.</li>
+<li><strong>Joining the rankings on Android.</strong> You connect Google Play Games. Google gives the game a one-time code, and Unity exchanges it for a player account linked to your Play Games player ID. We do not receive your Google name, email address or profile picture.</li>
+<li><strong>Joining the rankings on iOS.</strong> You connect Game Center. Game Center gives the game a signed proof of your player (a signature, a timestamp and your Game Center team player ID), and Unity checks it and links a player account to that ID. We do not receive your Apple Account, name or email address.</li>
+<li><strong>Nickname.</strong> You choose a nickname (4 to 16 characters). It is stored on Unity's servers and shown to other players next to your score. Offensive names are removed and may be replaced with a random name.</li>
+<li><strong>Scores.</strong> After a ranked Stay Up run the game sends the run's ID, the waves you survived, the chapter, whether it was Extreme and when it ended. The server works out the points. It also keeps the IDs of your last 50 runs and of the ranking rewards you collected.</li>
+</ul>
+<p>Android and iOS players share the same boards. If you play on both, the server sees two separate players.</p>
+<h2>In-app purchases</h2>
+<p>Purchases are made through Google Play or the App Store. The store handles the payment and sends you the receipt; we do not receive your name, card or billing details. The game keeps a record of each purchase (product, the store's transaction ID, time) in your save, so that what you bought is delivered once and can be restored. We have no payment server of our own.</p>
+<p>The game uses Unity's in-app purchasing library. According to Unity's own declaration, this library may send Unity information about purchases and technical data: purchase history, an installation or device identifier, product interaction and diagnostic data. Unity's policy applies to it (<a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a>).</p>
+<h2>Ads</h2>
+<p>The game shows only rewarded video ads. An ad plays only when you tap a button to get something for it: getting back up once in a run, up to three Small Knots a day, double gold after a run, or a free reroll. There are no banners and no ads that start on their own.</p>
+<p>The ads come from Unity LevelPlay (ad mediation) and the Unity Ads network, run by Unity Technologies and its affiliate ironSource. Unity also uses the data below for its own purposes, under its own policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a>.</p>
+<p>When the ad software runs, it sends Unity:</p>
+<ul>
+<li>device identifiers: on Android the advertising ID; on iOS an identifier for this app or for Unity's software, not the iOS advertising identifier (see below);</li>
+<li>your IP address and the approximate location it gives (for example your country or city);</li>
+<li>device details such as model, operating system, language, screen size and connection type;</li>
+<li>which ads were shown, watched to the end or tapped, and how long and how often the game is used;</li>
+<li>according to Unity's declaration, purchase history;</li>
+<li>technical and performance data about the ad software.</li>
+</ul>
+<p>Unity uses this to show ads and choose them, to pay us for watched ads, to measure ads, to prevent fraud and keep the service secure, and for analytics.</p>
+<p><strong>Your choice in the EEA, the UK, Switzerland and Türkiye.</strong> Before the ad software starts, the game asks whether our ad partners may use this device's ad data to show you ads. Allow and No are offered equally. If you choose No, the game does not start the ad software at all: you see no ads and no ad buttons, and no data goes to our ad partners. If you buy No Ads, you get the ad rewards without ads. Until you answer, no ad software starts and there is no ad button. The legal basis for the ads and for the use of your device's ad data is your consent (GDPR Art. 6(1)(a); in Türkiye, explicit consent under KVKK Art. 5(1)). Once you have allowed ads, counting them and preventing fraud also rest on our and Unity's legitimate interest in paying for the game with ads and keeping ads secure (GDPR Art. 6(1)(f); KVKK Art. 5(2)(f)).</p>
+<p><strong>The switch in Settings.</strong> In the countries above the switch is called <strong>Ads</strong>. It holds your answer to the question above, and you can change it at any time. Turning it on starts the ad software. Turning it off tells our ad partners that you no longer consent and not to sell or share your data, and the game stops showing ads at once; ad software that has already started stays loaded until you close the game and is not started when you open it again. Elsewhere the switch is called <strong>Personal ads</strong> and starts on. Turning it off tells our ad partners not to choose ads using your device's ad data and not to sell or share your data (the US "do not sell or share" signal); you still see ads.</p>
+<p><strong>Advertising ID.</strong> On Android the ad software reads your device's advertising ID. You can delete it in your phone's settings (Settings &gt; Privacy &gt; Ads &gt; Delete advertising ID; menu names differ by phone). Apps then get a string of zeros instead. On iOS the game does not ask for permission to track you, so neither the game nor its ad partners get the iOS advertising identifier (IDFA), and the game does not track you across other companies' apps and websites. On iOS, ad results are measured with Apple's SKAdNetwork, which does not identify you.</p>
+<p><strong>Inside an ad.</strong> Unity ads carry a privacy icon. Tapping it shows Unity's own privacy choices.</p>
+<p><strong>No Ads.</strong> If you buy No Ads, you get the ad rewards without watching ads. For No Ads owners the game does not start the ad software and does not show the ad question, so no data goes to our ad partners. Data they received before you bought it stays with Unity under its policy.</p>
+<p>Without an internet connection the ad buttons are not shown.</p>
+<h2>Gift codes and personal gifts</h2>
+<p>Gift codes and personal gifts are kept in a Google Firebase Firestore database that we run. The game only reads from it; it never writes to it.</p>
 <ul>
 <li><strong>Personal gifts.</strong> When the game starts and when you return to the Shelter (at most once every five minutes), it asks the database whether there is a gift waiting for your random ID. The request contains that ID.</li>
 <li><strong>Gift codes.</strong> When you type a code in Settings, the game asks the database for that code. The request contains the code you typed.</li>
 </ul>
-<p>As with any internet request, Google's servers receive your IP address and basic technical details of the connection in order to answer. Google processes this as our service provider under its own terms (<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>). We do not use it to identify you and we do not combine it with anything else.</p>
-<p><strong>Game engine.</strong> Psyooth is made with the Unity engine. Unity may send anonymous technical details about the device (for example the phone model, the operating system version and the graphics hardware) to Unity Technologies so they can improve the engine. This does not include your name, your save or anything you type. See <a href="https://unity.com/legal/privacy-policy.">https://unity.com/legal/privacy-policy.</a></p>
-<p>If you play offline, none of these requests are made and the rest of the game works as usual.</p>
-<h2>If you contact us</h2>
-<p>If you write to us, or send us your random ID so we can give you a gift (for example after a lost save), we see your email address and what you wrote, and we may store a gift entry under your ID in the database. We use this only to answer you and deliver the gift. Ask us at any time and we will delete it.</p>
-<h2>If you send feedback in the game</h2><p>The game has a Feedback button. If you use it, we receive what you write, the email address you add (only if you add one), and a few details that help us find the problem: the game version, platform, device model, operating system version, the game language and the game's random ID. It goes through Google Forms, so Google stores it for us, and we get it by email. We use it only to improve the game and to answer you. Ask us at any time and we will delete it.</p>
-<h2>If you sign up as a tester</h2><p>If you sign up on psyooth.com to test the game, we receive the email address you enter and the platform you choose (Android or iOS). The form runs on Google Forms, so Google stores the answers for us. We use these details to invite you to the test and share your email with the store you chose. If you also sign up for Psyooth news, we record your choice and its date and email you about game updates. Each update email includes an unsubscribe link. Unsubscribing leaves your test invite in place. Ask us at any time and we will delete it.</p>
+<h2>If you send feedback in the game</h2>
+<p>The game has a Feedback button. If you use it, we receive what you write, the email address you add (only if you add one), and a few details that help us find the problem: the game version, platform, device model, operating system version, the game language, the screen you were on and the game's random ID. It goes through Google Forms, so Google stores it for us, and we get it by email. We use it only to improve the game and to answer you.</p>
+<h2>Sharing a run result</h2>
+<p>The share button on the result card hands a picture of your finished run to your device's own share menu. The game does not send the picture anywhere itself; where it goes is your choice in that menu. On iOS, if you choose Save Image, the system asks for permission to add the picture to your photos. The game cannot read your photo library.</p>
+<h2>Technical data</h2>
+<ul>
+<li><strong>Game engine.</strong> Psyooth is made with the Unity engine. Unity may send anonymous technical details about the device (for example the phone model, the operating system version and the graphics hardware) to Unity Technologies. This does not include your name, your save or anything you type.</li>
+<li><strong>Update check.</strong> The game reads a small file from psyooth.com to see whether a newer version exists. Nothing about you is sent in that request.</li>
+<li><strong>Crash reports.</strong> The game has no crash-reporting or analytics tool of our own. Google Play and the App Store may show us anonymous crash and performance reports if you have agreed to share them in your device settings.</li>
+<li>As with any internet request, the servers that answer (Google, Unity, Apple, our site's host) receive your IP address and basic connection details. We do not use them to identify you. All requests use HTTPS.</li>
+</ul>
+<p>If you play offline, none of these requests are made. The story chapters work as usual; rankings, purchases, ads, gifts and cloud saves wait until you are online.</p>
+<h2>If you contact us or sign up on psyooth.com</h2>
+<p>If you write to us, we see your email address and what you wrote. If you send us your random ID so we can give you a gift (for example after a lost save), we may store a gift entry under that ID in the database.</p>
+<p>If you signed up on psyooth.com to test the game, we hold the email address you entered and the platform you chose. If you also asked for Psyooth news, we record that choice and its date and email you about game updates. Each update email has an unsubscribe link.</p>
 <h2>Links to other sites</h2>
 <p>The "Follow us" buttons in Settings open our pages on X, Instagram, TikTok and YouTube in your browser or in those apps. The game sends nothing to them. Once you are there, their own privacy policies apply.</p>
-<h2>What the game does not do today</h2>
+<h2>Who receives data</h2>
+<p>We use these service providers, each only for the purpose above: Google (Play Games, Play billing, Firebase Firestore, Google Forms), Apple (Game Center, iCloud, App Store purchases) and Unity Technologies (engine, purchasing library, sign-in for rankings, rankings). They must give your data the same or equal protection as this policy describes.</p>
+<p>For ads, Unity Technologies (LevelPlay and Unity Ads) receives the data described under Ads and also uses it for its own purposes, under its own policy.</p>
+<p>We do not sell personal data for money. Some US state laws count giving data to ad partners for targeted ads as "sharing"; you can stop it with the Personal ads switch.</p>
+<h2>What the game does not do</h2>
 <ul>
-<li>No sign-in or account.</li>
-<li>No advertising SDK and no advertising ID.</li>
-<li>No in-app purchases or billing.</li>
-<li>No analytics, crash-reporting or tracking SDK of our own (only the engine's anonymous device statistics described above).</li>
-<li>No access to your location, contacts, camera, microphone or files.</li>
-<li>We do not sell or share personal data.</li>
+<li>No ads that start on their own: no banners and no interstitials.</li>
+<li>On iOS, no tracking across other companies' apps and websites, and no use of the iOS advertising identifier (IDFA).</li>
+<li>No analytics or tracking SDK of our own.</li>
+<li>No location permission: the game cannot read your device's location. Our ad partners estimate an approximate location from your IP address (see Ads).</li>
+<li>No access to your contacts, camera or microphone, and no reading of your photos or files.</li>
 </ul>
-<p>Ads that you choose to watch, optional purchases, and sign-in for leaderboards (Google Play Games) may be added in a later version. Before that happens we will update this policy and say what data those features use.</p>
+<h2 id="delete">Deleting your data</h2>
+<p>You can ask us to delete your data at any time. You do not need the game installed.</p>
+<ol>
+<li><strong>Ranking account (nickname, scores, Unity player record).</strong> Write to <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a> from any address and give your nickname, or the ID shown at the bottom of Settings. We delete the nickname, your scores on the boards that are still running, the saved ranking items and the player record within 30 days and confirm by email. A score on a board that has already ended cannot be edited; it leaves when that board's archive is dropped.</li>
+<li><strong>Feedback, emails and tester sign-up.</strong> Write to the same address. We delete the messages and your email address within 30 days.</li>
+<li><strong>Personal gift entries.</strong> Send us your random ID and we delete the entries under it.</li>
+<li><strong>Cloud save on Android.</strong> It is in your own Google account. Open Google Play Games &gt; Settings &gt; Delete Play Games account and data, and delete the data for Psyooth.</li>
+<li><strong>Cloud save on iOS.</strong> It is in your own iCloud. Open Settings &gt; [your name] &gt; iCloud &gt; Manage Account Storage &gt; Psyooth and delete its data.</li>
+<li><strong>Save on your device.</strong> Clear the app's data or uninstall the game.</li>
+<li><strong>Purchase records.</strong> Google and Apple keep your purchase history under their own rules; we cannot delete it.</li>
+<li><strong>Ad data.</strong> We do not hold it; Unity does. Write to Unity at <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>, or write to us and we will pass your request on. On Android you can also delete your advertising ID (see Ads).</li>
+</ol>
+<p>We keep feedback and emails until you ask us to delete them or we no longer need them. Ranking data stays while your ranking account exists.</p>
 <h2>Children</h2>
-<p>Psyooth tells stories about neglected and abandoned animals and is not aimed at young children. We do not knowingly collect personal data from children. Because the game has no account and collects no personal details, there is nothing for a child to give us through the game.</p>
+<p>Psyooth tells stories about neglected and abandoned animals and is not aimed at children. It is meant for players aged 13 and older, and our ad settings mark it as not directed to children. We do not knowingly collect personal data from children. If you believe a child has sent us personal data, write to us and we will delete it.</p>
 <h2>Your rights</h2>
-<p>Depending on where you live (for example under the GDPR in the EU or the KVKK in Türkiye), you have the right to ask what data we hold about you, to have it corrected or deleted, and to object to its use. In practice the only data we may hold is an email you sent us and a gift entry under your random ID. Write to dystokles@gmail.com and we will answer within 30 days.</p>
+<p>Depending on where you live (for example under the GDPR in the EU or the KVKK in Türkiye), you have the right to ask what data we hold about you, to have it corrected or deleted, and to object to its use. The data we may hold is: your nickname and ranking scores, feedback and emails you sent us, a tester sign-up, and gift entries under your random ID. Write to <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a> and we will answer within 30 days. Ad data held by Unity is covered by Unity's policy; you can ask Unity directly (<a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>) or through us.</p>
 <h2>Changes</h2>
 <p>We will post any change to this policy on this page and change the date at the top.</p></section><hr><section id="tr" lang="tr"><h1>Psyooth Gizlilik Politikası</h1>
-<p><strong>Geliştirici:</strong> Dystokles · <strong>İletişim:</strong> dystokles@gmail.com · <strong>Son güncelleme:</strong> 7 Aralık 2026</p>
-<p>Bu politika Psyooth mobil oyununun Android ve iOS sürümleri (paket ve bundle kimliği <code>com.psyooth</code>) içindir ve oyunun bugünkü hâlini anlatır. Oyun, verilerinizi etkileyecek biçimde değişirse önce bu sayfayı güncelleriz.</p>
+<p><strong>Geliştirici:</strong> Dystokles · <strong>İletişim:</strong> <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a> · <strong>Son güncelleme:</strong> 22 Aralık 2026</p>
+<p>Bu politika Psyooth mobil oyununun Android ve iOS sürümleri (paket ve bundle kimliği <code>com.psyooth</code>) içindir. Sıralamalar, satın alma ve reklamlar herkese açık ilk sürümle açılır; ondan önceki test sürümlerinde hepsi bulunmayabilir. Oyun, verilerinizi etkileyecek biçimde değişirse önce bu sayfayı güncelleriz.</p>
 <h2>Kısaca</h2>
 <ul>
-<li>Oyunu hesap açmadan oynarsınız. Adınızı, e-postanızı, telefon numaranızı, konumunuzu, rehberinizi ya da fotoğraflarınızı istemeyiz.</li>
-<li>İlerlemeniz cihazınızda saklanır.</li>
-<li>Oyunda bugün reklam, satın alma, analiz ya da takip aracı yoktur.</li>
-<li>Oyunun internet üzerinden gönderdiği tek şey, hediye kodlarını ve hediyeleri okumak için yaptığı istektir. Bu istekte, oyunun kaydınız için kendi ürettiği rastgele bir kimlik kullanılır. Oyun motoru (Unity) da cihazınızla ilgili anonim teknik bilgiler gönderebilir (aşağıya bakın).</li>
+<li>Oyunu hesap açmadan oynayabilirsiniz. Adınızı, telefon numaranızı, konumunuzu, rehberinizi ya da fotoğraflarınızı istemeyiz.</li>
+<li>Google Play Games (Android) ya da Game Center (iOS) ile giriş isteğe bağlıdır. Giriş, kaydınızı kendi Google ya da iCloud hesabınıza yedekler.</li>
+<li>Giriş yapan oyuncular bir takma ad seçip Sabaha Kadar sıralamalarına girebilir. Takma ad ve puan diğer oyunculara görünür.</li>
+<li>Oyunda isteğe bağlı uygulama içi satın alma vardır. Ödemeyi Google Play ya da App Store alır; kart bilgilerinizi görmeyiz.</li>
+<li>Oyunda yalnızca ödül için dokunduğunuzda oynayan video reklamlar vardır. Reklamlar Unity'den gelir; Unity, Android'deki reklam kimliği gibi cihaz verilerini alır. Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre ve Türkiye'de oyun reklam yazılımını yalnızca siz izin verirseniz başlatır; diğer ülkelerde kişisel reklamı Ayarlar'dan kapatabilirsiniz. Reklamsız'ı alırsanız oyun reklam yazılımını hiç başlatmaz.</li>
+<li>Kişisel verileri para karşılığı satmayız.</li>
 </ul>
 <h2>Cihazınızda saklananlar</h2>
-<p>Kaydınız (ilerleme, ayarlar, altınlar, açtıklarınız, kullandığınız hediye kodları) cihazınızda, uygulamanın kendi depolama alanında durur. Bize gönderilmez. Uygulamanın verilerini temizler ya da oyunu kaldırırsanız kayıt silinir; biz geri getiremeyiz.</p>
+<p>Kaydınız (ilerleme, ayarlar, altın ve Pati, açtıklarınız, kullandığınız hediye kodları, satın almalarınızın kaydı, takma adınız) cihazınızda, uygulamanın kendi depolama alanında durur.</p>
 <p>Oyun ilk açıldığında kaydınız için rastgele bir kimlik üretir (şuna benzer: <code>b6f0c3d2-7a1e-4c57-9d0e-2f4a8c1e9b77</code>). Bu kimlik cihazınızdan, Google ya da Apple hesabınızdan veya size ait başka bir bilgiden türetilmez. Ayarlar'ın en altında görebilirsiniz.</p>
-<h2>Oyunun internet üzerinden gönderdikleri</h2>
-<p>Hediye kodları ve kişiye özel hediyeler, bizim işlettiğimiz bir Google Firebase Firestore veritabanında durur. Oyun bu veritabanından yalnızca okur, oraya hiçbir şey yazmaz. Bütün istekler HTTPS ile yapılır.</p>
+<h2>Giriş ve bulut kaydı (isteğe bağlı)</h2>
+<p><strong>Android: Google Play Games.</strong> Giriş yaparsanız kaydınız kendi Google hesabınızdaki Kayıtlı Oyunlar'a kopyalanır; başka bir Android cihazda geri alabilirsiniz. Google bu kaydı kendi koşullarına göre saklar (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). Google hesabınızdaki kayıtları biz okuyamayız. Oyun, Play Games oyuncu kimliğinizi öğrenir ve hesabın değiştiğini anlayabilmek için cihazınızda yalnızca karıştırılmış bir özetini (hash) tutar.</p>
+<p><strong>iOS: Game Center.</strong> Game Center'a giriş yaptıysanız kaydınız Game Center kayıtlı oyunları aracılığıyla kendi iCloud'unuza kopyalanır. Apple bu kaydı kendi koşullarına göre saklar (<a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>). Biz okuyamayız. Oyun, Game Center oyuncu kimliğinizin de aynı amaçla yalnızca karıştırılmış bir özetini cihazınızda tutar.</p>
+<p>Android'de yapılan kayıt iOS'a, iOS'ta yapılan kayıt Android'e taşınmaz: her mağazanın hesabı kendi kaydını tutar.</p>
+<p>Giriş yapmazsanız kayıt yalnızca cihazınızda durur. Bu durumda uygulamanın verilerini temizler ya da oyunu kaldırırsanız kayıt silinir; biz geri getiremeyiz.</p>
+<h2>Sıralamalar ve takma adlar</h2>
+<p>Sabaha Kadar sıralamaları Unity Gaming Services (Unity Technologies) üzerinde çalışır; Unity bu verileri bizim adımıza işler (<a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a>). Sıralamalar çıkış günü açılır.</p>
+<ul>
+<li><strong>Giriş yapmadan tabloya bakmak.</strong> Oyun Unity ile anonim bir oturum açar. Unity bu oturuma rastgele bir oyuncu kimliği verir; oturum anahtarı cihazınızda tutulur.</li>
+<li><strong>Android'de sıralamaya girmek.</strong> Google Play Games'e bağlanırsınız. Google oyuna tek kullanımlık bir kod verir, Unity bu kodu Play Games oyuncu kimliğinize bağlı bir oyuncu hesabına çevirir. Google adınız, e-posta adresiniz ya da profil resminiz bize gelmez.</li>
+<li><strong>iOS'ta sıralamaya girmek.</strong> Game Center'a bağlanırsınız. Game Center oyuna oyuncunuz için imzalı bir kanıt verir (bir imza, bir zaman damgası ve Game Center takım oyuncu kimliğiniz); Unity bunu doğrular ve o kimliğe bağlı bir oyuncu hesabı açar. Apple Hesabınız, adınız ya da e-posta adresiniz bize gelmez.</li>
+<li><strong>Takma ad.</strong> Bir takma ad seçersiniz (4–16 karakter). Unity'nin sunucularında saklanır ve puanınızın yanında diğer oyunculara gösterilir. Küfürlü ya da uygunsuz isimler kaldırılır, yerine rastgele bir isim verilebilir.</li>
+<li><strong>Puanlar.</strong> Sıralamaya giren bir Sabaha Kadar oyunundan sonra oyun şunları gönderir: oyunun kimliği, dayandığınız dalga sayısı, bölüm, Zor Mod olup olmadığı ve bitiş zamanı. Puanı sunucu hesaplar. Sunucu ayrıca son 50 oyununuzun kimliğini ve aldığınız sıralama ödüllerinin kimliklerini tutar.</li>
+</ul>
+<p>Android ve iOS oyuncuları aynı tablolarda yer alır. İkisinde de oynuyorsanız sunucu sizi iki ayrı oyuncu olarak görür.</p>
+<h2>Uygulama içi satın alma</h2>
+<p>Satın almalar Google Play ya da App Store üzerinden yapılır. Ödemeyi mağaza alır, makbuzu size mağaza gönderir; adınız, kartınız ya da fatura bilgileriniz bize gelmez. Oyun, aldığınız şeyin bir kez teslim edilmesi ve geri yüklenebilmesi için her satın almanın kaydını (ürün, mağazanın işlem kimliği, zaman) kayıt dosyanızda tutar. Kendi ödeme sunucumuz yoktur.</p>
+<p>Oyun, Unity'nin uygulama içi satın alma kitaplığını kullanır. Unity'nin kendi beyanına göre bu kitaplık Unity'ye satın almalarla ilgili bilgi ve teknik veri gönderebilir: satın alma geçmişi, bir kurulum ya da cihaz kimliği, ürün etkileşimi ve tanılama verisi. Bunlar için Unity'nin politikası geçerlidir (<a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a>).</p>
+<h2>Reklamlar</h2>
+<p>Oyunda yalnızca ödüllü video reklam vardır. Reklam, karşılığında bir şey almak için bir düğmeye dokunduğunuzda oynar: bir oyunda bir kez ayağa kalkmak, günde en fazla üç Küçük Düğüm, oyun sonunda iki kat altın ya da bedava yenileme. Afiş reklam yoktur, kendiliğinden açılan reklam yoktur.</p>
+<p>Reklamlar Unity LevelPlay (reklam aracılık hizmeti) ve Unity Ads ağından gelir; ikisini Unity Technologies ve bağlı şirketi ironSource işletir. Unity aşağıdaki verileri kendi amaçları için de kullanır; bunlar için Unity'nin kendi politikası geçerlidir: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a>.</p>
+<p>Reklam yazılımı çalışırken Unity'ye şunları gönderir:</p>
+<ul>
+<li>cihaz kimlikleri: Android'de reklam kimliği; iOS'ta bu uygulamaya ya da Unity'nin yazılımına ait bir kimlik (iOS reklam kimliği değil, aşağıya bakın);</li>
+<li>IP adresiniz ve ondan çıkan yaklaşık konum (örneğin ülkeniz ya da şehriniz);</li>
+<li>model, işletim sistemi, dil, ekran boyutu ve bağlantı türü gibi cihaz bilgileri;</li>
+<li>hangi reklamların gösterildiği, sonuna kadar izlendiği ya da dokunulduğu; oyunun ne kadar süre ve ne sıklıkla oynandığı;</li>
+<li>Unity'nin kendi beyanına göre satın alma geçmişi;</li>
+<li>reklam yazılımının teknik ve performans verileri.</li>
+</ul>
+<p>Unity bunları reklam göstermek ve seçmek, izlenen reklamlar için bize ödeme yapmak, reklamların sonucunu ölçmek, dolandırıcılığı önlemek, hizmeti güvende tutmak ve analiz için kullanır.</p>
+<p><strong>Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre ve Türkiye'de seçiminiz.</strong> Oyun, reklam yazılımını başlatmadan önce reklam ortaklarımızın size reklam göstermek için bu cihazın reklam verilerini kullanıp kullanamayacağını sorar. İzin vermek ve vermemek eşit biçimde sunulur. İzin vermezseniz oyun reklam yazılımını hiç başlatmaz: reklam da reklam düğmesi de görmezsiniz, reklam ortaklarımıza veri gitmez. Reklamsız'ı alırsanız reklam ödüllerini reklam izlemeden alırsınız. Yanıt vermediğiniz sürece de reklam yazılımı başlamaz ve reklam düğmesi görünmez. Reklamların ve cihazınızın reklam verilerinin kullanılmasının hukuki dayanağı açık rızanızdır (KVKK madde 5/1; GDPR madde 6/1-a). İzin verdikten sonra reklamların sayılması ve dolandırıcılığın önlenmesi, oyunu reklamla finanse etmek ve reklamları güvenli tutmak konusundaki bizim ve Unity'nin meşru menfaatine de dayanır (KVKK madde 5/2-f; GDPR madde 6/1-f).</p>
+<p><strong>Ayarlar'daki anahtar.</strong> Yukarıdaki ülkelerde anahtarın adı <strong>Reklamlar</strong>. Soruya verdiğiniz yanıtı tutar; dilediğiniz zaman değiştirebilirsiniz. Açmak reklam yazılımını başlatır. Kapatmak, reklam ortaklarımıza artık izin vermediğinizi ve verilerinizi satmamalarını ve paylaşmamalarını bildirir; oyun da reklam göstermeyi hemen bırakır. Önceden başlamış reklam yazılımı oyunu kapatana kadar yüklü kalır, oyunu yeniden açtığınızda başlatılmaz. Diğer ülkelerde anahtarın adı <strong>Kişisel reklam</strong> ve açık başlar. Kapatmak, reklam ortaklarımıza reklamları cihazınızın reklam verilerine göre seçmemelerini, verilerinizi satmamalarını ve paylaşmamalarını bildirir (ABD'deki "satma ya da paylaşma" isteği); reklamları yine görürsünüz.</p>
+<p><strong>Reklam kimliği.</strong> Android'de reklam yazılımı cihazınızın reklam kimliğini okur. Bu kimliği telefonunuzun ayarlarından silebilirsiniz (Ayarlar &gt; Gizlilik &gt; Reklamlar &gt; Reklam kimliğini sil; menü adları telefona göre değişebilir). Sildikten sonra uygulamalar kimlik yerine sıfırlardan oluşan bir değer alır. iOS'ta oyun sizi takip etmek için izin istemez; bu yüzden ne oyun ne de reklam ortakları iOS reklam kimliğini (IDFA) alır ve oyun sizi başka şirketlerin uygulamalarında ve sitelerinde takip etmez. iOS'ta reklamların sonucu, Apple'ın sizi tanımayan SKAdNetwork sistemiyle ölçülür.</p>
+<p><strong>Reklamın içinde.</strong> Unity reklamlarında bir gizlilik simgesi bulunur. Dokunduğunuzda Unity'nin kendi gizlilik seçenekleri açılır.</p>
+<p><strong>Reklamsız.</strong> Reklamsız'ı satın alırsanız reklam ödüllerini reklam izlemeden alırsınız. Reklamsız sahibi için oyun reklam yazılımını başlatmaz ve reklam sorusunu göstermez; böylece reklam ortaklarımıza veri gitmez. Satın almadan önce gitmiş veriler Unity'nin politikasına göre Unity'de kalır.</p>
+<p>İnternet yoksa reklam düğmeleri görünmez.</p>
+<h2>Hediye kodları ve kişiye özel hediyeler</h2>
+<p>Hediye kodları ve kişiye özel hediyeler, bizim işlettiğimiz bir Google Firebase Firestore veritabanında durur. Oyun bu veritabanından yalnızca okur, oraya hiçbir şey yazmaz.</p>
 <ul>
 <li><strong>Kişiye özel hediyeler.</strong> Oyun açılırken ve Yuva'ya her dönüşünüzde (en fazla beş dakikada bir) veritabanına, rastgele kimliğiniz için bekleyen bir hediye olup olmadığını sorar. İstekte bu kimlik yer alır.</li>
 <li><strong>Hediye kodları.</strong> Ayarlar'da bir kod yazdığınızda oyun veritabanına o kodu sorar. İstekte yazdığınız kod yer alır.</li>
 </ul>
-<p>Her internet isteğinde olduğu gibi, Google'ın sunucuları yanıt verebilmek için IP adresinizi ve bağlantıya ait temel teknik bilgileri alır. Google bunları hizmet sağlayıcımız olarak kendi koşullarına göre işler (<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>). Biz bu bilgiyi sizi tanımak için kullanmayız ve başka bir bilgiyle birleştirmeyiz.</p>
-<p><strong>Oyun motoru.</strong> Psyooth, Unity oyun motoruyla yapıldı. Unity, motoru geliştirmek için cihazla ilgili anonim teknik bilgileri (örneğin telefon modeli, işletim sistemi sürümü, grafik donanımı) Unity Technologies'e gönderebilir. Bu bilgilerde adınız, kaydınız ya da yazdığınız bir şey yer almaz. Bkz. <a href="https://unity.com/legal/privacy-policy.">https://unity.com/legal/privacy-policy.</a></p>
-<p>İnternetsiz oynarsanız bu isteklerin hiçbiri yapılmaz; oyunun geri kalanı her zamanki gibi çalışır.</p>
-<h2>Bize yazarsanız</h2>
-<p>Bize yazarsanız ya da size hediye gönderebilmemiz için rastgele kimliğinizi iletirseniz (örneğin kaydınız kaybolduğunda), e-posta adresinizi ve yazdıklarınızı görürüz; veritabanında kimliğinizin altına bir hediye kaydı açabiliriz. Bunları yalnızca size yanıt vermek ve hediyeyi ulaştırmak için kullanırız. Dilediğiniz zaman isteyin, sileriz.</p>
-<h2>Oyunda geri bildirim gönderirseniz</h2><p>Oyunda bir Geri bildirim butonu var. Kullanırsanız yazdıklarınızı, eklediğiniz e-posta adresini (yalnızca eklerseniz) ve sorunu bulmamıza yardım eden birkaç bilgiyi alırız: oyun sürümü, platform, cihaz modeli, işletim sistemi sürümü, oyunun dili ve oyunun rastgele kimliği. Bunlar Google Formlar üzerinden gelir; Google bizim için saklar, biz de e-postayla alırız. Yalnızca oyunu geliştirmek ve size yanıt vermek için kullanırız. Dilediğiniz zaman isteyin, sileriz.</p>
-<h2>Tester olarak kaydolursanız</h2><p>psyooth.com'da oyunu test etmek için kaydolursanız, yazdığınız e-posta adresini ve seçtiğiniz platformu (Android ya da iOS) alırız. Form Google Formlar üzerinden çalışır; yanıtları bizim için Google saklar. Bu bilgileri test davetinizi göndermek için kullanır, e-posta adresinizi seçtiğiniz mağazayla paylaşırız. Psyooth haberlerini de almak isterseniz tercihinizi ve tarihini kaydeder, oyun güncellemelerini e-postayla bildiririz. Her güncelleme e-postasındaki bağlantıdan abonelikten çıkabilirsiniz. Test davetiniz geçerliliğini korur. Dilediğiniz zaman isteyin, sileriz.</p>
+<h2>Oyunda geri bildirim gönderirseniz</h2>
+<p>Oyunda bir Geri bildirim düğmesi var. Kullanırsanız yazdıklarınızı, eklediğiniz e-posta adresini (yalnızca eklerseniz) ve sorunu bulmamıza yardım eden birkaç bilgiyi alırız: oyun sürümü, platform, cihaz modeli, işletim sistemi sürümü, oyunun dili, o sırada açık olan ekran ve oyunun rastgele kimliği. Bunlar Google Formlar üzerinden gelir; Google bizim için saklar, biz de e-postayla alırız. Yalnızca oyunu geliştirmek ve size yanıt vermek için kullanırız.</p>
+<h2>Oyun sonucunu paylaşmak</h2>
+<p>Sonuç kartındaki paylaş düğmesi, biten oyununuzun bir resmini cihazınızın kendi paylaşım menüsüne verir. Oyun resmi kendisi hiçbir yere göndermez; nereye gideceğini o menüde siz seçersiniz. iOS'ta "Resmi Kaydet"i seçerseniz sistem, resmi fotoğraflarınıza eklemek için izin ister. Oyun fotoğraf arşivinizi okuyamaz.</p>
+<h2>Teknik veriler</h2>
+<ul>
+<li><strong>Oyun motoru.</strong> Psyooth, Unity oyun motoruyla yapıldı. Unity, cihazla ilgili anonim teknik bilgileri (örneğin telefon modeli, işletim sistemi sürümü, grafik donanımı) Unity Technologies'e gönderebilir. Bu bilgilerde adınız, kaydınız ya da yazdığınız bir şey yer almaz.</li>
+<li><strong>Güncelleme denetimi.</strong> Oyun, daha yeni bir sürüm olup olmadığını görmek için psyooth.com'dan küçük bir dosya okur. Bu istekte sizinle ilgili bir bilgi gönderilmez.</li>
+<li><strong>Çökme raporları.</strong> Oyunda bize ait bir çökme raporlama ya da analiz aracı yoktur. Cihaz ayarlarınızda paylaşmayı kabul ettiyseniz Google Play ve App Store bize anonim çökme ve performans raporları gösterebilir.</li>
+<li>Her internet isteğinde olduğu gibi, yanıt veren sunucular (Google, Unity, Apple, sitemizin barındırıcısı) IP adresinizi ve bağlantıya ait temel teknik bilgileri alır. Biz bunları sizi tanımak için kullanmayız. Bütün istekler HTTPS ile yapılır.</li>
+</ul>
+<p>İnternetsiz oynarsanız bu isteklerin hiçbiri yapılmaz. Hikâye bölümleri her zamanki gibi çalışır; sıralama, satın alma, reklamlar, hediyeler ve bulut kaydı internete bağlanana kadar bekler.</p>
+<h2>Bize yazarsanız ya da psyooth.com'da kaydolursanız</h2>
+<p>Bize yazarsanız e-posta adresinizi ve yazdıklarınızı görürüz. Size hediye gönderebilmemiz için rastgele kimliğinizi iletirseniz (örneğin kaydınız kaybolduğunda), veritabanında o kimliğin altına bir hediye kaydı açabiliriz.</p>
+<p>psyooth.com'da oyunu test etmek için kaydolduysanız, yazdığınız e-posta adresi ve seçtiğiniz platform bizdedir. Psyooth haberlerini de istediyseniz bu tercihi ve tarihini kaydeder, oyun güncellemelerini e-postayla bildiririz. Her güncelleme e-postasında abonelikten çıkma bağlantısı vardır.</p>
 <h2>Başka sitelere bağlantılar</h2>
 <p>Ayarlar'daki "Bizi takip et" düğmeleri X, Instagram, TikTok ve YouTube sayfalarımızı tarayıcınızda ya da o uygulamalarda açar. Oyun bu sitelere hiçbir şey göndermez. Oraya geçtiğinizde o sitelerin kendi gizlilik politikaları geçerlidir.</p>
-<h2>Oyunun bugün yapmadıkları</h2>
+<h2>Veriler kimlere gider</h2>
+<p>Şu hizmet sağlayıcıları, her birini yalnızca yukarıdaki amaçla kullanırız: Google (Play Games, Play ödeme sistemi, Firebase Firestore, Google Formlar), Apple (Game Center, iCloud, App Store satın almaları) ve Unity Technologies (oyun motoru, satın alma kitaplığı, sıralama girişi, sıralamalar). Verilerinizi en az bu politikada anlatıldığı kadar korumak zorundadırlar.</p>
+<p>Reklamlar için Unity Technologies (LevelPlay ve Unity Ads), "Reklamlar" bölümünde yazan verileri alır ve bunları kendi politikasına göre kendi amaçları için de kullanır.</p>
+<p>Kişisel verileri para karşılığı satmayız. ABD'nin bazı eyalet yasaları, hedefli reklam için reklam ortaklarına veri verilmesini "paylaşım" sayar; bunu Kişisel reklam anahtarıyla durdurabilirsiniz.</p>
+<h2>Oyunun yapmadıkları</h2>
 <ul>
-<li>Giriş ya da hesap yok.</li>
-<li>Reklam SDK'sı ve reklam kimliği yok.</li>
-<li>Uygulama içi satın alma ya da ödeme yok.</li>
-<li>Bize ait analiz, hata raporlama ya da takip SDK'sı yok (yalnızca yukarıda anlatılan, motorun anonim cihaz istatistikleri).</li>
-<li>Konumunuza, rehberinize, kameranıza, mikrofonunuza ya da dosyalarınıza erişim yok.</li>
-<li>Kişisel verileri satmayız, paylaşmayız.</li>
+<li>Kendiliğinden açılan reklam yok: afiş ve geçiş reklamı yok.</li>
+<li>iOS'ta başka şirketlerin uygulamalarında ve sitelerinde takip yok; iOS reklam kimliği (IDFA) kullanılmaz.</li>
+<li>Bize ait analiz ya da takip SDK'sı yok.</li>
+<li>Konum izni yok: oyun cihazınızın konumunu okuyamaz. Reklam ortaklarımız IP adresinizden yaklaşık bir konum çıkarır ("Reklamlar" bölümü).</li>
+<li>Rehberinize, kameranıza ya da mikrofonunuza erişim yok; fotoğraflarınız ve dosyalarınız okunmaz.</li>
 </ul>
-<p>Sonraki sürümlerde, isteğinize bağlı izlenen reklamlar, isteğe bağlı satın almalar ve sıralamalar için giriş (Google Play Games) eklenebilir. Bu olmadan önce politikayı günceller, bu özelliklerin hangi verileri kullandığını yazarız.</p>
+<h2 id="sil">Verilerinizi silmek</h2>
+<p>Verilerinizin silinmesini dilediğiniz zaman isteyebilirsiniz. Oyunun yüklü olması gerekmez.</p>
+<ol>
+<li><strong>Sıralama hesabı (takma ad, puanlar, Unity oyuncu kaydı).</strong> Herhangi bir adresten <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a>'a yazın; takma adınızı ya da Ayarlar'ın en altındaki kimliği belirtin. Takma adı, süren tablolardaki puanlarınızı, kayıtlı sıralama verilerini ve oyuncu kaydını 30 gün içinde siler, e-postayla bildiririz. Bitmiş bir tablodaki puan düzenlenemez; o tablonun arşivi düşünce silinir.</li>
+<li><strong>Geri bildirim, e-postalar ve testçi kaydı.</strong> Aynı adrese yazın. Mesajları ve e-posta adresinizi 30 gün içinde sileriz.</li>
+<li><strong>Kişiye özel hediye kayıtları.</strong> Rastgele kimliğinizi gönderin, altındaki kayıtları sileriz.</li>
+<li><strong>Android bulut kaydı.</strong> Kendi Google hesabınızdadır. Google Play Games &gt; Ayarlar &gt; Play Games hesabını ve verilerini sil bölümünden Psyooth verisini silebilirsiniz.</li>
+<li><strong>iOS bulut kaydı.</strong> Kendi iCloud'unuzdadır. Ayarlar &gt; [adınız] &gt; iCloud &gt; Hesap Saklama Alanını Yönet &gt; Psyooth bölümünden verisini silebilirsiniz.</li>
+<li><strong>Cihazdaki kayıt.</strong> Uygulamanın verilerini temizleyin ya da oyunu kaldırın.</li>
+<li><strong>Satın alma kayıtları.</strong> Satın alma geçmişinizi Google ve Apple kendi kurallarına göre saklar; biz silemeyiz.</li>
+<li><strong>Reklam verileri.</strong> Bu veriler bizde değil, Unity'dedir. Unity'ye <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a> adresinden yazabilir ya da bize yazabilirsiniz; isteğinizi Unity'ye iletiriz. Android'de reklam kimliğinizi de silebilirsiniz ("Reklamlar" bölümü).</li>
+</ol>
+<p>Geri bildirimleri ve e-postaları, siz silinmesini isteyene ya da ihtiyacımız kalmayana kadar saklarız. Sıralama verileri, sıralama hesabınız durduğu sürece saklanır.</p>
 <h2>Çocuklar</h2>
-<p>Psyooth ihmal edilmiş ve terk edilmiş hayvanların hikâyelerini anlatır; küçük çocuklara yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız. Oyunda hesap olmadığı ve kişisel bilgi istenmediği için, bir çocuğun oyun üzerinden bize verebileceği bir bilgi de yoktur.</p>
+<p>Psyooth ihmal edilmiş ve terk edilmiş hayvanların hikâyelerini anlatır; çocuklara yönelik değildir. Oyun 13 yaş ve üstü oyuncular içindir; reklam ayarlarımızda da çocuklara yönelik olmayan bir oyun olarak işaretlidir. Çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri gönderdiğini düşünüyorsanız yazın, sileriz.</p>
 <h2>Haklarınız</h2>
-<p>Yaşadığınız yere göre (örneğin Türkiye'de KVKK, AB'de GDPR kapsamında) hakkınızda hangi verileri tuttuğumuzu öğrenme, bunların düzeltilmesini ya da silinmesini isteme ve kullanılmasına itiraz etme hakkınız vardır. Uygulamada elimizde olabilecek tek veri, bize gönderdiğiniz e-posta ile rastgele kimliğinizin altındaki hediye kaydıdır. dystokles@gmail.com adresine yazın; 30 gün içinde yanıt veririz.</p>
+<p>Yaşadığınız yere göre (örneğin Türkiye'de KVKK, AB'de GDPR kapsamında) hakkınızda hangi verileri tuttuğumuzu öğrenme, bunların düzeltilmesini ya da silinmesini isteme ve kullanılmasına itiraz etme hakkınız vardır. Elimizde olabilecek veriler şunlardır: takma adınız ve sıralama puanlarınız, bize gönderdiğiniz geri bildirim ve e-postalar, testçi kaydınız ve rastgele kimliğinizin altındaki hediye kayıtları. <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a> adresine yazın; 30 gün içinde yanıt veririz. Unity'nin tuttuğu reklam verileri için Unity'nin politikası geçerlidir; isteğinizi doğrudan Unity'ye (<a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>) ya da bize iletebilirsiniz.</p>
 <h2>Değişiklikler</h2>
 <p>Bu politikada yapacağımız her değişikliği bu sayfada yayımlar, üstteki tarihi güncelleriz.</p></section>
 <footer>© 2026 Dystokles · <a href="mailto:dystokles@gmail.com">dystokles@gmail.com</a></footer></main><script>
